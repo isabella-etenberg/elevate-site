@@ -10,9 +10,9 @@
 <header><a class="brand" href="./"><img src="logo.svg" alt="Elevate" width="190" height="68"></a></header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="small">Last updated: December 5, 2026 &middot; <a href="privacy-fr.html">Lire en fran&ccedil;ais</a></p>
+<p class="small">Last updated: December 7, 2026 &middot; <a href="privacy-fr.html">Lire en fran&ccedil;ais</a></p>
 
-<p>Elevate: Daily Planner ("Elevate", "we", "us") is operated by Isabella Etenberg Holdings Inc. in Barrie, Ontario, Canada. This policy explains what information the Elevate app collects, why, who handles it, how long we keep it, and the choices you have. In short: your information is yours, we use it only to run the app for you, we never sell it, and we don't use it for advertising or to track you across other companies' apps and websites.</p>
+<p>Elevate: Daily Planner ("Elevate", "we", "us") is operated by Isabella Etenberg Holdings Inc. in Barrie, Ontario, Canada. This policy explains what information the Elevate app collects, why, who handles it, how long we keep it, and the choices you have. In short: your information is yours, we use it only to run and improve the app for you, we never sell it, and we don't use it for advertising or to track you across other companies' apps and websites.</p>
 
 <h2>Information you give us</h2>
 <ul>
@@ -27,12 +27,26 @@
 
 <h2>Information collected automatically</h2>
 <ul>
-<li><strong>Setup progress:</strong> which setup step you reach and, for some steps, the choices you made there (for example the areas you picked), so we can find and fix places where people get stuck and improve setup. We do not use third-party analytics or advertising tools for this. It is kept in our own database.</li>
+<li><strong>Setup progress:</strong> which setup step you reach and, for some steps, the choices you made there (for example the areas you picked), so we can find and fix places where people get stuck and improve setup. This part is kept in our own database. If you also allow analytics, it is sent to PostHog too (see Analytics below).</li>
 <li><strong>Rhythm suggestions:</strong> which kinds of suggestion you add or skip (for example "film a post" or "follow up with a lead"), and the cycle phase you were in at the time, so your suggestions can lean toward the kinds you finish. We don't save the words of your tasks or goals for this. It is kept in our own database.</li>
 <li><strong>Subscription status:</strong> whether you have an active trial or subscription, and your purchase history (see RevenueCat and Apple below).</li>
-<li><strong>Technical data:</strong> like most services, our hosting and email providers keep short-term technical logs (for example IP address, device type, and timestamps) to keep the service secure and working. We don't use advertising identifiers, and the app contains no third-party advertising or tracking tools. When you scan a receipt or a handwritten list, the text is read on your phone using Google's ML Kit, so the photo never goes to Google for this. ML Kit does send Google basic technical details, such as your phone model, its software version, and error and speed numbers, to keep its tool working. This is not linked to your account.</li>
-<li><strong>Crash reports:</strong> if the app crashes, a short report is sent to Sentry, our crash-reporting service. It contains the error itself, the app version, and your phone model and iOS version. It does not include your name, email, account details, anything you've entered, or screenshots. Sentry stores these reports in the United States.</li>
+<li><strong>Technical data:</strong> like most services, our hosting and email providers keep short-term technical logs (for example IP address, device type, and timestamps) to keep the service secure and working. We don't use advertising identifiers, and the app contains no third-party advertising tools and nothing that tracks you across other companies' apps and websites. When you scan a receipt or a handwritten list, the text is read on your phone using Google's ML Kit, so the photo never goes to Google for this. ML Kit does send Google basic technical details, such as your phone model, its software version, and error and speed numbers, to keep its tool working. This is not linked to your account.</li>
+<li><strong>Crash reports:</strong> if you allow analytics and the app crashes, a short report is sent to Sentry, our crash-reporting service. It contains the error itself, the app version, and your phone model and iOS version. It does not include your name, email, account details, anything you've entered, or screenshots. Sentry stores these reports in the United States.</li>
 </ul>
+
+<h2>Analytics</h2>
+<p>If you allow it, we use PostHog, a product analytics service, to understand how Elevate is used so we can improve it. PostHog stores this data in the United States. We also use Sentry to receive crash reports, but only if you allow it.</p>
+<p><strong>What we collect if you allow it.</strong> The screens you visit, the features you use, your answers during set-up (including your money goal and current income), which notifications we sent you and whether you opened them, and crash reports.</p>
+<p><strong>If you also allow health,</strong> we add your cycle phase, mood, symptoms and what's weighing on you.</p>
+<p><strong>What we never collect.</strong> Your notes, the names of your tasks and habits, your name, and your email address.</p>
+<p><strong>Your choice.</strong> Analytics is off until you allow it. We ask at the end of set-up, with a separate choice for health. You can change either one anytime in Settings, and when you turn one off we stop sending data straight away. If you choose "Not now", nothing is sent and the answers kept on your phone are deleted.</p>
+<p><strong>If you make an account,</strong> what you allowed is linked to your account, so we can see how people who sign up use Elevate.</p>
+<p><strong>How long we keep it.</strong> We keep analytics data for up to 12 months, then it's deleted.</p>
+<p><strong>Deleting your data.</strong> If you delete your account in the app, we also delete your analytics data. If you never made an account and want your data removed, email <a href="mailto:hello@isabellaetenberg.com">hello@isabellaetenberg.com</a> and we'll reply within 30 days.</p>
+<p><strong>Getting a copy.</strong> You can ask for a copy of the analytics data we hold about you the same way.</p>
+
+<h2>Emails</h2>
+<p>If you tick the box when you sign up, we'll use your email address and name to send you tips and updates about Elevate. You can unsubscribe anytime from any email or in Settings. We never send marketing email to anyone who hasn't said yes. Emails we need to send to run your account, like a receipt or a password reset, are separate.</p>
 
 <h2>Calendars and other accounts you connect</h2>
 <ul>
@@ -95,7 +109,8 @@
 <li><strong>RevenueCat</strong> confirms whether your subscription is active so we can unlock Premium. It receives an app user ID, your purchase information, and basic device information.</li>
 <li><strong>Resend</strong> delivers our account emails (it sees your email address and the message being sent).</li>
 <li><strong>GitHub</strong> runs our automated backup jobs. Your files pass through it briefly while being copied and are not stored there.</li>
-<li><strong>Sentry</strong> receives anonymous crash reports (see "Crash reports" above) so we can find and fix problems.</li>
+<li><strong>PostHog</strong> receives the analytics described in the Analytics section, only if you allow it. It stores this data in the United States.</li>
+<li><strong>Sentry</strong> receives anonymous crash reports, only if you allow analytics (see "Crash reports" above) so we can find and fix problems.</li>
 <li><strong>Anthropic</strong> reads what you share with the AI features and sends back the result.</li>
 <li><strong>ElevenLabs</strong> turns Elevate's spoken replies into a voice (it receives the words of the reply).</li>
 <li><strong>OpenAI</strong> does the same only if ElevenLabs can't be reached.</li>
@@ -117,7 +132,7 @@
 <h2>Your rights and choices</h2>
 <p>You can access, correct, export, or delete your information in the app, or ask us to help. Depending on where you live, you may also have the right to: know what personal information we hold; get a copy in a portable format; correct or delete it; object to or restrict certain processing; withdraw consent you have given; and complain to your local privacy regulator. This includes rights under Canada's PIPEDA and Quebec's Law 25, the EU and UK GDPR, the California Consumer Privacy Act, Australia's Privacy Act, and similar laws. We will not treat you differently for using these rights. Contact us at the address below and we will respond within 30 days.</p>
 <p>If we decline a request, you can appeal. Reply to our answer, or email us with the subject "Appeal", and we will review it and respond within 45 days, explaining the outcome. If you are still not satisfied, you can contact your privacy regulator or, in the US, your state attorney general. Elevate does not track you across other companies' apps or websites, so there is nothing for a "Do Not Track" signal to switch off.</p>
-<p><strong>If you are in the EU or UK:</strong> we process your data to provide the service you asked for (contract), to keep it secure and improve it (our legitimate interests, balanced against your rights), to meet legal duties, and, for health information and optional connections, with your consent. <strong>If you are a Washington or Nevada resident:</strong> the "Health information" section above and our <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a> are our consumer health data privacy notice; we collect health data only to provide the features you use, do not sell it, and you may access, delete, or withdraw consent for it as described here.</p>
+<p><strong>If you are in the EU or UK:</strong> we process your data to provide the service you asked for (contract), to keep it secure and improve it (our legitimate interests, balanced against your rights), to meet legal duties, and, for analytics, marketing emails, health information and optional connections, with your consent. <strong>If you are a Washington or Nevada resident:</strong> the "Health information" section above and our <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a> are our consumer health data privacy notice; we collect health data only to provide the features you use, do not sell it, and you may access, delete, or withdraw consent for it as described here.</p>
 
 <h2>Children</h2>
 <p>Elevate is for people aged 16 and older and is not directed to children. We do not knowingly collect information from anyone under 16. If you believe a child under 16 has given us information, contact us and we will delete it. If you are under 18, you need a parent or guardian's permission to subscribe.</p>
