@@ -36,11 +36,12 @@
 
 <h2>Analytics</h2>
 <p>If you allow it, we use PostHog, a product analytics service, to understand how Elevate is used so we can improve it. PostHog stores this data in the United States. We also use Sentry to receive crash reports, but only if you allow it.</p>
-<p><strong>What we collect if you allow it.</strong> The screens you visit, the features you use, your answers during set-up (including your money goal and current income), which notifications we sent you and whether you opened them, and crash reports.</p>
+<p><strong>What we collect if you allow it.</strong> The screens you visit, the features you use, your answers during set-up (including your money goal and current income), which notifications we sent you and whether you opened them, a random ID PostHog creates for your install of Elevate (never your advertising ID), and crash reports.</p>
 <p><strong>If you also allow health,</strong> we add your cycle phase, mood, symptoms and what's weighing on you.</p>
 <p><strong>What we never collect.</strong> Your notes, the names of your tasks and habits, your name, and your email address.</p>
 <p><strong>Your choice.</strong> Analytics is off until you allow it. We ask at the end of set-up, with a separate choice for health. You can change either one anytime in Settings, and when you turn one off we stop sending data straight away. If you choose "No thanks", nothing is sent and the answers kept on your phone are deleted.</p>
 <p><strong>If you make an account,</strong> what you allowed is linked to your account, so we can see how people who sign up use Elevate.</p>
+<p><strong>Subscription events.</strong> Separately from the choices above, when you start a trial, subscribe, renew, cancel or are refunded, our subscription service (RevenueCat) tells PostHog, along with your app user ID, so we can see how many people subscribe and stay. This never includes health or money entries, your name, or your email.</p>
 <p><strong>How long we keep it.</strong> We keep analytics data for up to 12 months, then it's deleted.</p>
 <p><strong>Deleting your data.</strong> If you delete your account in the app, we also delete your analytics data. If you never made an account, your analytics data isn't linked to your name or email, so we usually can't tell which data is yours. You can still email <a href="mailto:hello@isabellaetenberg.com">hello@isabellaetenberg.com</a> and we'll do what we can, and reply within 30 days.</p>
 <p><strong>Getting a copy.</strong> If you have an account, you can ask for a copy of the analytics data we hold about you by emailing <a href="mailto:hello@isabellaetenberg.com">hello@isabellaetenberg.com</a>.</p>
@@ -106,10 +107,10 @@
 <li><strong>Supabase</strong> hosts our database, file storage, and sign-in system. Your data is stored in Canada (Central).</li>
 <li><strong>Cloudflare</strong> stores backup copies of the photos you add to your vision board and outfit tracker so they can be recovered if something goes wrong.</li>
 <li><strong>Apple</strong> processes subscription payments and handles refunds; we never see your card or payment details.</li>
-<li><strong>RevenueCat</strong> confirms whether your subscription is active so we can unlock Premium. It receives an app user ID, your purchase information, and basic device information.</li>
+<li><strong>RevenueCat</strong> confirms whether your subscription is active so we can unlock Premium. It receives an app user ID, your purchase information, and basic device information. It also passes your subscription events to PostHog (see Analytics).</li>
 <li><strong>Resend</strong> delivers our account emails (it sees your email address and the message being sent).</li>
 <li><strong>GitHub</strong> runs our automated backup jobs. Your files pass through it briefly while being copied and are not stored there.</li>
-<li><strong>PostHog</strong> receives the analytics described in the Analytics section, only if you allow it. It stores this data in the United States.</li>
+<li><strong>PostHog</strong> receives the analytics described in the Analytics section, only if you allow it, plus subscription events from RevenueCat. It stores this data in the United States.</li>
 <li><strong>Sentry</strong> receives anonymous crash reports, only if you allow analytics (see "Crash reports" above) so we can find and fix problems.</li>
 <li><strong>Anthropic</strong> reads what you share with the AI features and sends back the result.</li>
 <li><strong>ElevenLabs</strong> turns Elevate's spoken replies into a voice (it receives the words of the reply).</li>
